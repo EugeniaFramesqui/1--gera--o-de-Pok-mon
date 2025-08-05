@@ -1,0 +1,91 @@
+/* style.css */
+body {
+    font-family: Arial, sans-serif;
+    background-image: repeating-linear-gradient(45deg,#f2f2f2,#f2f2f2 20px,#e0e0e0 20px,#e0e0e0 40px);
+    background-attachment: fixed;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+  }
+  
+  
+  .pokemon-card {
+    width: 180px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s;
+  }
+
+  .pokemon-card:hover {
+    transform: scale(1.03);
+  }
+  
+  .pokemon-number {
+    color: #888;
+    font-size: 14px;
+    margin: 8px 0 4px 0;
+  }
+  
+  .pokemon-img {
+    width: 100px;
+    height: auto;
+  }
+  
+  .pokemon-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 5px 0;
+  }
+  
+  .pokemon-types {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  
+  .type {
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: white;
+  }
+
+  
+  /* Cores dos tipos */ 
+  .planta { background-color: #78C850; }
+  .veneno { background-color: #A040A0; }
+  .fogo   { background-color: #F08030; }
+  .agua   { background-color: #6890F0; }
+  .pedra   { background-color: #b8a038; }
+  .terrestre   { background-color: #e0c068; }
+  .voador {background-color: #a890f0;}
+  .gelo {background-color: #98D8D8;}
+  .eletrico {background-color: #f8d030;}
+  .normal {background-color: #a8a878;}
+  .lutador {background-color: #c03028;}
+  .psiquico {background-color: #f85888;}
+  .inseto {background-color: #a8b820;}
+  .fantasma {background-color: #705898;}
+  .dragao {background-color: #7038f8;}
+
+  .card-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    justify-content: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .header{
+    text-align: center;
+  }
+
+

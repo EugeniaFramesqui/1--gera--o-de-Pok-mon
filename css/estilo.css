@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: repeating-linear-gradient(45deg,#f2f2f2,#f2f2f2 20px,#e0e0e0 20px,#e0e0e0 40px);
+    background-attachment: fixed;
+    padding: 30px;
+}
+
+.pokemon-profile {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.pokemon-profile h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.pokemon-number {
+    font-size: 16px;
+    color: #666;
+}
+
+.profile-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.profile-info-box {
+    background-color: #0099cc;
+    color: white;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 200px;
+}
+
+.profile-info-box h2 {
+    margin-top: 0;
+}
+
+
+.planta { background-color: #78C850; }
+.veneno { background-color: #A040A0; }
+.fogo   { background-color: #F08030; }
+.agua   { background-color: #6890F0; }
+.pedra   { background-color: #b8a038; }
+.terrestre   { background-color: #e0c068; }
+.voador {background-color: #a890f0;}
+.gelo {background-color: #98D8D8;}
+.eletrico {background-color: #f8d030;}
+.normal {background-color: #a8a878;}
+.lutador {background-color: #c03028;}
+.psiquico {background-color: #f85888;}
+.inseto {background-color: #a8b820;}
+.fantasma {background-color: #705898;}
+.dragao {background-color: #7038f8;}
+.aço {background-color: #b8b8d0;}
+.escuro {background-color: #705848;}
+
+.faixa-pokedex {
+    background-color: #dcdcdc;
+    border-radius: 0 0 20px 20px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    
+  }
+  
+  .botao {
+    background-color: #cfcfcf;
+    padding: 10px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+  
+  .botao:hover {
+    background-color: #bbb;
+  }
+  
+  .centro {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+    text-align: center;
+    flex: 1;
+  }
+
+  .evolucao {
+    background-color: #333;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    margin-top: 30px;
+  }
+  
+  .evo-box {
+    background-color: #444;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 150px;
+  }
+  
+  .evo-box img {
+    width: 100px;
+    height: auto;
+  }
+  
+  .arrow {
+    font-size: 30px;
+    margin: 0 10px;
+    color: white;
+  }
+  
+  
+  .secao-centralizada {
+    text-align: center;     /* centraliza o título e o conteúdo abaixo */
+    margin-top: 30px;
+  }
+  
+  .tipos-container {
+    display: inline-flex;   /* importante para centralizar inline */
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  
+  .tipo {
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  .typee {
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 14px;
+    color: black;
+    display: inline-block;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  
